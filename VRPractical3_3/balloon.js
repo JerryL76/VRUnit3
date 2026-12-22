@@ -5,9 +5,9 @@ class Balloon{
         this.z;
         this.dx = 0.2;
 
-        this.obj = carTemplate.cloneNode(true);
+        this.obj = balloonTemplate.cloneNode(true);
         this.obj.addEventListener("click", ()=>{
-            this.drive = true;
+            this.pop = true;
         })
     
         this.obj.setAttribute("position",{x:x, y:y, z:z});
@@ -15,9 +15,7 @@ class Balloon{
     
   }
   drive(){
-    if(this.drive){
-        this.x += this.dx;
-        this.obj.setAttribute("position",{x:this.x, y:this.y, z:this.z});
+    if(this.pop){
         this.obj.setAttribute("opacity", 0);
     }
   }
