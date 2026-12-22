@@ -14,7 +14,7 @@ class Balloon{
         scene.append(this.obj);  
     
   }
-  drive(){
+  pop(){
     if(this.pop){
         this.obj.setAttribute("opacity", 0);
     }
