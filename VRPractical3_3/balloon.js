@@ -1,4 +1,4 @@
-class Car{
+class Balloon{
     constructor(x, y, z){
         this.x;
         this.y;
@@ -18,6 +18,7 @@ class Car{
     if(this.drive){
         this.x += this.dx;
         this.obj.setAttribute("position",{x:this.x, y:this.y, z:this.z});
+        this.obj.setAttribute("opacity", 0);
     }
   }
 
